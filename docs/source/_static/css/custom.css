@@ -8,3 +8,13 @@
     background-position: bottom;
     background-color: #79A6FF;
 }
+
+#rtd-search-form {
+    background-image:
+        linear-gradient(rgba(10, 25, 60, 0.5), rgba(10, 25, 60, 0.5)),
+        url("../images/background/top.png");
+    background-repeat: repeat-x;
+    background-position: bottom;
+    background-color: #79A6FFAA;
+    border: 4px black solid;
+}
