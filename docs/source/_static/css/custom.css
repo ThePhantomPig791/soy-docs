@@ -1,3 +1,9 @@
 .wy-side-scroll {
-    background-image: url("../images/background.png");
+    background-image: url("../images/background/wall.png");
+}
+
+.wy-side-nav-search {
+    background-image: url("../images/background/top.png");
+    background-repeat: repeat-x;
+    background-position: bottom;
 }
