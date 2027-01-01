@@ -1,22 +1,13 @@
-Welcome to Lumache's documentation!
+Subjects of Ymir
 ===================================
 
-**Lumache** (/lu'make/) is a Python library for cooks and food lovers
-that creates recipes mixing random ingredients.
-It pulls data from the `Open Food Facts database <https://world.openfoodfacts.org/>`_
-and offers a *simple* and *intuitive* API.
+**Subjects of Ymir** is a mod that brings Titan Shifting and other mechanics from Attack on Titan into Minecraft!
 
-Check out the :doc:`usage` section for further information, including
-how to :ref:`installation` the project.
+The goal of SOY is to be as vanilla-friendly as possible while giving you a fun and engaging Attack on Titan experience.
+
+This documentation has information about all of SOY's features, including Titan Shifting, ODM Gear, and its various structures. 
+All of these mechanics can be fun to experience blind, so beware of spoilers!
 
 .. note::
 
-   This project is under active development.
-
-Contents
---------
-
-.. toctree::
-
-   usage
-   api
+   Subjects of Ymir is still in Beta. Expect more Titans and content soon!
