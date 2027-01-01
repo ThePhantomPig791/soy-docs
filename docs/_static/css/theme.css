@@ -1,6 +1,4 @@
-.wy-nav-content-wrap {
-    background-image: url("../images/background.png");
+.wy-side-scroll {
+    background-image: url("../images/background.png") !important;
     background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
 }
