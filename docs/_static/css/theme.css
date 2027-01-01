@@ -1,7 +1,6 @@
-body {
-    font-family: 'Times New Roman', Times, serif;
-}
-
-.wy-nav-side {
-    background-image: url("images/background.png");
+.wy-nav-content-wrap {
+    background-image: url("../images/background.png");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
 }
