@@ -13,10 +13,9 @@ All of these mechanics can be fun to experience blind, so beware of spoilers!
    Subjects of Ymir is still in Beta. Expect more Titans and content soon!
 
 .. toctree::
-    :hidden:
     :maxdepth: 2
     :caption: Items
-    items/index
+    items/items
 
     :caption: Mechanics
-    mechanics/index
+    mechanics/titan_shifting
