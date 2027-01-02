@@ -30,6 +30,14 @@ templates_path = ['_templates']
 # -- Options for HTML output
 
 html_theme = 'sphinx_rtd_theme'
+html_theme_options = {
+    "collapse_navbar": True,
+    'collapse_navigation': False,
+    'sticky_navigation': False,
+    'navigation_depth': 4,
+    'includehidden': True,
+    'titles_only': False,
+}
 
 html_static_path = ['_static']
 html_css_files = [
@@ -38,3 +46,11 @@ html_css_files = [
 
 # -- Options for EPUB output
 epub_show_urls = 'footnote'
+
+
+def add_page_specific_js(app, pagename, templatename, context, doctree):
+    if pagename == 'items/index':
+        app.add_js_file('js/items.js')
+
+def setup(app):
+    app.connect('html-page-context', add_page_specific_js)
