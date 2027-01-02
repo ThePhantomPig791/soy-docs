@@ -43,6 +43,7 @@ code {
 
 .wy-side-nav-search, .wy-nav-top {
     background-image: url("../images/background/top.png");
+    background-position: bottom;
     background-repeat: repeat-x;
     background-color: #79A6FF;
     bottom: -2px;
