@@ -8,10 +8,32 @@
     max-width: max-content;
 }
 
-.note {
+.admonition.note {
     background-color: #1a2250 !important;
     border: 3px #0e0429 solid;
     border-radius: 3px;
+}
+.admonition.caution {
+    background: hsl(39, 90%, 81%) !important;
+    border: 3px #6b3805 solid;
+    border-radius: 3px;
+    color: #000000 !important;
+}
+.admonition.caution .admonition-title  {
+    color: #000000 !important;
+}
+
+code {
+    background: #1a2250 !important;
+    border: 3px #0e0429 solid !important;
+    border-radius: 5px !important;
+    color: #e97568 !important;
+}
+
+.sd-dropdown {
+    background: #1a2250 !important;
+    border: 3px #0e0429 solid !important;
+    border-radius: 5px !important;
 }
 
 
@@ -19,10 +41,9 @@
     background-image: url("../images/background/wall.png");
 }
 
-.wy-side-nav-search {
+.wy-side-nav-search, .wy-nav-top {
     background-image: url("../images/background/top.png");
     background-repeat: repeat-x;
-    background-position: bottom;
     background-color: #79A6FF;
     bottom: -2px;
 }
@@ -45,9 +66,8 @@
 input {
     background-image:
         linear-gradient(rgba(10, 25, 60, 0.5), rgba(10, 25, 60, 0.5)),
-        url("../images/background/top.png");
-    background-repeat: repeat-x;
-    background-position: bottom;
+        url("../images/background/wall.png");
+    background-position: -14px;
     background-color: #79A6FFAA;
     border: 4px black solid;
     color: #FFFFFF
@@ -58,12 +78,34 @@ img.pixelated {
     image-rendering: pixelated;
 }
 
+div.centered-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;  
+}
+.centered-images > * {
+  margin: 0 !important;
+}
+.centered-images img {
+  display: block;
+  margin: 0 !important;
+}
+
+img { /* auto-resizing */
+    max-width: 100%;
+    height: auto !important;
+    display: block;
+    margin: 0 auto;
+}
+
 
 
 .items-menu-wrapper {
     display: flex;
     justify-content: center;
     font-family: 'Minecraft Seven';
+    padding: 20%;
 }
 
 .items-menu {
@@ -71,6 +113,7 @@ img.pixelated {
     position: relative;
     place-items: center;
     image-rendering: pixelated;
+    scale: 3;
 }
 
 .items-menu-text {
@@ -90,6 +133,17 @@ img.pixelated {
     position: fixed;
     color: #FFFFFF;
     pointer-events: none;
+}
+
+@media (max-width: 1150px) {
+    .items-menu {
+        scale: 2.25;
+    }
+}
+@media (max-width: 900px) {
+    .items-menu {
+        scale: 1.5;
+    }
 }
 
 @font-face {

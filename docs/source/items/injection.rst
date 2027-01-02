@@ -1,25 +1,29 @@
 Injections and Vials
 ===================================
 
-.. image:: ../_static/images/items/injection.png
-    :width: 256px
-    :height: 256px
-    :class: pixelated
-.. image:: ../_static/images/items/injection_empty.png
-    :width: 256px
-    :height: 256px
-    :class: pixelated
+.. container:: centered-images
 
-\
+    .. image:: ../_static/images/items/injection.png
+        :width: 256px
+        :height: 256px
+        :class: pixelated centered
+    .. image:: ../_static/images/items/injection_empty.png
+        :width: 256px
+        :height: 256px
+        :class: pixelated centered
 
-.. image:: ../_static/images/items/vial.png
-    :width: 256px
-    :height: 256px
-    :class: pixelated
-.. image:: ../_static/images/items/vial_empty.png
-    :width: 256px
-    :height: 256px
-    :class: pixelated
+
+.. container:: centered-images
+
+    .. image:: ../_static/images/items/vial.png
+        :width: 256px
+        :height: 256px
+        :class: pixelated centered
+    .. image:: ../_static/images/items/vial_empty.png
+        :width: 256px
+        :height: 256px
+        :class: pixelated centered
+
 
 Injections and Vials let you transport and consume Spinal Fluid. An Injection can hold 100 Spinal Fluid, and a Vial can hold 300.
 

@@ -18,6 +18,7 @@ extensions = [
     'sphinx.ext.autosummary',
     'sphinx.ext.intersphinx',
     "sphinx.ext.autosectionlabel",
+    "sphinx_design",
 ]
 
 autosectionlabel_prefix_document = True

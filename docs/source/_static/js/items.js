@@ -1,3 +1,5 @@
+const minWidthForMaxScale = 800;
+
 document.addEventListener('DOMContentLoaded', () => {
     if (!document.querySelector('.item-menu-marker')) return;
 
@@ -71,11 +73,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const menuWrapper = document.createElement('div');
     menuWrapper.className = 'items-menu-wrapper';
-    menuWrapper.style.padding = '15%';
 
     const menu = document.createElement('div');
     menu.className = 'items-menu';
-    menu.style.scale = 3;
 
     const menuText = document.createElement('p');
     menuText.className = 'items-menu-text';
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
         sprite.height = 16;
         sprite.width = 16;
 
-        let x = 8 + (i % 9) * 18, y = 17 + Math.floor(i / 9) * 18;
+        let x = 8 + (i % 9) * 18, y = 18 + Math.floor(i / 9) * 18;
 
         item.style.position = 'absolute';
         item.style.left = `${x}px`;
