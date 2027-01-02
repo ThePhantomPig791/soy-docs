@@ -17,7 +17,10 @@ extensions = [
     'sphinx.ext.autodoc',
     'sphinx.ext.autosummary',
     'sphinx.ext.intersphinx',
+    "sphinx.ext.autosectionlabel",
 ]
+
+autosectionlabel_prefix_document = True
 
 intersphinx_mapping = {
     'python': ('https://docs.python.org/3/', None),
@@ -43,14 +46,9 @@ html_static_path = ['_static']
 html_css_files = [
     'css/custom.css',
 ]
+html_js_files = [
+    'js/items.js'
+]
 
 # -- Options for EPUB output
 epub_show_urls = 'footnote'
-
-
-def add_page_specific_js(app, pagename, templatename, context, doctree):
-    if pagename == 'items/index':
-        app.add_js_file('js/items.js')
-
-def setup(app):
-    app.connect('html-page-context', add_page_specific_js)

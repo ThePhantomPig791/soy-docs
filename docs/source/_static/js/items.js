@@ -1,8 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
+    if (!document.querySelector('.item-menu-marker')) return;
+
     const items = [
         // Format: id (for sprite), name (optional, for tooltip), href (optional link, falls back to id), heading (optional heading to specifically link to [e.g. '#bottom_of_page'])
         {id: 'injection'},
-        {id: 'vial'},
+        {id: 'vial', href: 'injection'},
         {id: 'activated_spine'},
         {id: 'spine'},
         {id: 'ribcage'},
@@ -69,8 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const menuWrapper = document.createElement('div');
     menuWrapper.className = 'items-menu-wrapper';
-    menuWrapper.style.padding = '20%';
-    menuWrapper.style.paddingBottom = '25%';
+    menuWrapper.style.padding = '15%';
 
     const menu = document.createElement('div');
     menu.className = 'items-menu';
@@ -86,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     menu.appendChild(menuImage);
     menuWrapper.appendChild(menu);
-    document.querySelector('.rst-content').querySelector('[role=main]').after(menuWrapper);
+    document.querySelector('.item-menu-marker').after(menuWrapper);
 
     const tooltip = document.createElement('div');
     tooltip.className = 'item-tooltip';

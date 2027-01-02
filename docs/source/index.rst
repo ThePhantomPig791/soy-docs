@@ -5,8 +5,9 @@ Subjects of Ymir
 
 The goal of SOY is to be as vanilla-friendly as possible while giving you a fun and engaging Attack on Titan experience.
 
-This documentation has information about all of SOY's features, including Titan Shifting, ODM Gear, and its various structures. 
-All of these mechanics can be fun to experience blind, so beware of spoilers!
+This documentation has information about all of SOY's features, including Titan Shifting, ODM Gear, and its various structures.
+
+*All of these mechanics can be fun to experience blind, so beware of spoilers!*
 
 .. note::
 
@@ -19,4 +20,5 @@ All of these mechanics can be fun to experience blind, so beware of spoilers!
     index
     items/index
     mechanics/index
+    misc/index
     *

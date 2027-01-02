@@ -1,7 +1,11 @@
 .wy-nav-content-wrap, .wy-nav-content, .rst-content {
     background-color: #27272e !important;
     color: #f7f0ff;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.wy-nav-content {
+    max-width: max-content;
 }
 
 .note {
@@ -20,6 +24,22 @@
     background-repeat: repeat-x;
     background-position: bottom;
     background-color: #79A6FF;
+    bottom: -2px;
+}
+
+.wy-menu .toctree-l1, .wy-menu .reference.internal, .wy-menu .current {
+    background: transparent !important;
+    color: #f7f0ff !important;
+    border: transparent;
+}
+
+.wy-menu .current .current .current {
+    text-decoration: underline;
+}
+
+.wy-menu .toctree-expand {
+    color: #f7f0ff !important;
+    text-decoration: none !important;
 }
 
 input {
@@ -31,6 +51,11 @@ input {
     background-color: #79A6FFAA;
     border: 4px black solid;
     color: #FFFFFF
+}
+
+
+img.pixelated {
+    image-rendering: pixelated;
 }
 
 
@@ -70,4 +95,10 @@ input {
 @font-face {
     font-family: 'Minecraft Seven';
     src: url('../fonts/minecraft-seven.woff2') format('woff2');
+}
+
+
+
+figure, figcaption {
+    text-align: center;
 }
